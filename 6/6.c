@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main()
 {
     int n, i, time = 0;
@@ -8,7 +7,6 @@ int main()
 
     printf("Enter number of processes: ");
     scanf("%d", &n);
-
     for(i = 0; i < n; i++)
     {
         printf("\nProcess P%d\n", i + 1);
@@ -19,9 +17,7 @@ int main()
 
         rt[i] = bt[i];
     }
-
     printf("\nExecution Order:\n");
-
     while(completed < n)
     {
         highest = -1;
@@ -34,7 +30,6 @@ int main()
                     highest = i;
             }
         }
-
         printf("P%d ", highest + 1);
 
         rt[highest]--;
@@ -43,8 +38,6 @@ int main()
         if(rt[highest] == 0)
             completed++;
     }
-
     printf("\n\nAll processes completed.");
-
     return 0;
 }

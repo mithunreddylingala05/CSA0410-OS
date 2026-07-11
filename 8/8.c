@@ -1,14 +1,11 @@
 #include <stdio.h>
-
 int main()
 {
     int n, i, tq, remain;
     int bt[10], rt[10];
     int time = 0;
-
     printf("Enter number of processes: ");
     scanf("%d", &n);
-
     printf("Enter Burst Time:\n");
     for(i = 0; i < n; i++)
     {
@@ -16,14 +13,10 @@ int main()
         scanf("%d", &bt[i]);
         rt[i] = bt[i];
     }
-
     printf("Enter Time Quantum: ");
     scanf("%d", &tq);
-
     remain = n;
-
     printf("\nExecution Order:\n");
-
     while(remain > 0)
     {
         for(i = 0; i < n; i++)
@@ -46,8 +39,6 @@ int main()
             }
         }
     }
-
     printf("\n\nTotal Execution Time = %d\n", time);
-
     return 0;
 }
